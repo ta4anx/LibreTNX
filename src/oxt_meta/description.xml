@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description xmlns="http://openoffice.org/extensions/description/2006"
+             xmlns:xlink="http://www.w3.org/1999/xlink"
+             xmlns:l="http://libreoffice.org/extensions/description/2011">
+  <identifier value="io.github.ta4anx.libretnx"/>
+  <version value="2.1.0"/>
+  <display-name>
+    <name lang="en">LibreTNX — Tanex Label Studio, Margin &amp; Barcode Suite</name>
+    <name lang="tr">LibreTNX — Tanex Etiket Stüdyosu, Margin &amp; Barkod Paketi</name>
+  </display-name>
+  <publisher>
+    <name lang="en" xlink:href="https://github.com/ta4anx/LibreTNX">ta4anx</name>
+    <name lang="tr" xlink:href="https://github.com/ta4anx/LibreTNX">ta4anx</name>
+  </publisher>
+  <dependencies>
+    <l:LibreOffice-minimal-version value="7.0" l:name="LibreOffice 7.0+"/>
+  </dependencies>
+</description>

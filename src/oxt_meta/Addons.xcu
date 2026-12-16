@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oor:component-data xmlns:oor="http://openoffice.org/2001/registry"
+                    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+                    oor:name="Addons"
+                    oor:package="org.openoffice.Office">
+  <node oor:name="AddonUI">
+
+    <!-- Top Menu Bar: LibreTNX (Writer & Calc) -->
+    <node oor:name="OfficeMenuBar">
+      <node oor:name="io.github.ta4anx.libretnx.menu" oor:op="replace">
+        <prop oor:name="Title" oor:type="xs:string">
+          <value xml:lang="en">LibreTNX</value>
+          <value xml:lang="tr">LibreTNX</value>
+        </prop>
+        <prop oor:name="Target" oor:type="xs:string">
+          <value>_self</value>
+        </prop>
+        <prop oor:name="Context" oor:type="xs:string">
+          <value>com.sun.star.text.TextDocument,com.sun.star.sheet.SpreadsheetDocument</value>
+        </prop>
+        <node oor:name="Submenu">
+          <node oor:name="m1_studio" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:io.github.ta4anx.libretnx.Dispatcher?studio</value>
+            </prop>
+            <prop oor:name="ImageIdentifier" oor:type="xs:string">
+              <value>%origin%/icons/studio</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">LibreTNX Control Hub (Templates &amp; Tools)...</value>
+              <value xml:lang="tr">LibreTNX Kontrol Merkezi (Şablon &amp; Araçlar)...</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+          </node>
+          <node oor:name="m2_tol" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:io.github.ta4anx.libretnx.Dispatcher?tolerance</value>
+            </prop>
+            <prop oor:name="ImageIdentifier" oor:type="xs:string">
+              <value>%origin%/icons/margin</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Margin &amp; Tolerance Tool (Offset, Gaps &amp; Padding)...</value>
+              <value xml:lang="tr">Margin &amp; Tolerans Aracı (Ofset, Aralık &amp; İç Boşluk)...</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+          </node>
+          <node oor:name="m2b_borders" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:io.github.ta4anx.libretnx.Dispatcher?toggle_borders</value>
+            </prop>
+            <prop oor:name="ImageIdentifier" oor:type="xs:string">
+              <value>%origin%/icons/borders</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Toggle Cut Guide Borders</value>
+              <value xml:lang="tr">Kesim Kılavuz Çizgilerini Aç / Kapat</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+          </node>
+          <node oor:name="m3_clone" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:io.github.ta4anx.libretnx.Dispatcher?clone</value>
+            </prop>
+            <prop oor:name="ImageIdentifier" oor:type="xs:string">
+              <value>%origin%/icons/clone</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Clone Label &amp; Auto-Sequence...</value>
+              <value xml:lang="tr">Etiket Klonla &amp; Seri Numaralandır...</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+          </node>
+          <node oor:name="m4_barcode" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:io.github.ta4anx.libretnx.Dispatcher?barcode</value>
+            </prop>
+            <prop oor:name="ImageIdentifier" oor:type="xs:string">
+              <value>%origin%/icons/barcode</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Insert QR Code &amp; Barcode (SVG)...</value>
+              <value xml:lang="tr">QR Kod &amp; Barkod Ekle (SVG)...</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+          </node>
+          <node oor:name="m5_batch" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:io.github.ta4anx.libretnx.Dispatcher?batch</value>
+            </prop>
+            <prop oor:name="ImageIdentifier" oor:type="xs:string">
+              <value>%origin%/icons/batch</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Batch Labels from Calc Rows...</value>
+              <value xml:lang="tr">Calc Satırlarından Toplu Etiket Üret...</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+          </node>
+        </node>
+      </node>
+    </node>
+
+    <!-- Toolbar: LibreTNX (Writer & Calc) -->
+    <node oor:name="OfficeToolBar">
+      <node oor:name="io.github.ta4anx.libretnx.toolbar" oor:op="replace">
+        <prop oor:name="Title" oor:type="xs:string">
+          <value xml:lang="en">LibreTNX</value>
+          <value xml:lang="tr">LibreTNX</value>
+        </prop>
+        <node oor:name="ToolBarItems">
+          <node oor:name="tb_studio" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:io.github.ta4anx.libretnx.Dispatcher?studio</value>
+            </prop>
+            <prop oor:name="ImageIdentifier" oor:type="xs:string">
+              <value>%origin%/icons/studio</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">LibreTNX Hub</value>
+              <value xml:lang="tr">LibreTNX Merkez</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+            <prop oor:name="Context" oor:type="xs:string">
+              <value>com.sun.star.text.TextDocument,com.sun.star.sheet.SpreadsheetDocument</value>
+            </prop>
+          </node>
+          <node oor:name="tb_tol" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:io.github.ta4anx.libretnx.Dispatcher?tolerance</value>
+            </prop>
+            <prop oor:name="ImageIdentifier" oor:type="xs:string">
+              <value>%origin%/icons/margin</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Margin Tool</value>
+              <value xml:lang="tr">Margin / Tolerans</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+            <prop oor:name="Context" oor:type="xs:string">
+              <value>com.sun.star.text.TextDocument,com.sun.star.sheet.SpreadsheetDocument</value>
+            </prop>
+          </node>
+          <node oor:name="tb_borders" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:io.github.ta4anx.libretnx.Dispatcher?toggle_borders</value>
+            </prop>
+            <prop oor:name="ImageIdentifier" oor:type="xs:string">
+              <value>%origin%/icons/borders</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Borders</value>
+              <value xml:lang="tr">Çizgiler</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+            <prop oor:name="Context" oor:type="xs:string">
+              <value>com.sun.star.text.TextDocument,com.sun.star.sheet.SpreadsheetDocument</value>
+            </prop>
+          </node>
+          <node oor:name="tb_clone" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:io.github.ta4anx.libretnx.Dispatcher?clone</value>
+            </prop>
+            <prop oor:name="ImageIdentifier" oor:type="xs:string">
+              <value>%origin%/icons/clone</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Clone</value>
+              <value xml:lang="tr">Klonla</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+            <prop oor:name="Context" oor:type="xs:string">
+              <value>com.sun.star.text.TextDocument,com.sun.star.sheet.SpreadsheetDocument</value>
+            </prop>
+          </node>
+          <node oor:name="tb_barcode" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:io.github.ta4anx.libretnx.Dispatcher?barcode</value>
+            </prop>
+            <prop oor:name="ImageIdentifier" oor:type="xs:string">
+              <value>%origin%/icons/barcode</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">QR / Barcode</value>
+              <value xml:lang="tr">QR / Barkod</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+            <prop oor:name="Context" oor:type="xs:string">
+              <value>com.sun.star.text.TextDocument,com.sun.star.sheet.SpreadsheetDocument</value>
+            </prop>
+          </node>
+          <node oor:name="tb_batch" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:io.github.ta4anx.libretnx.Dispatcher?batch</value>
+            </prop>
+            <prop oor:name="ImageIdentifier" oor:type="xs:string">
+              <value>%origin%/icons/batch</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Calc Batch</value>
+              <value xml:lang="tr">Calc Toplu</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+            <prop oor:name="Context" oor:type="xs:string">
+              <value>com.sun.star.text.TextDocument,com.sun.star.sheet.SpreadsheetDocument</value>
+            </prop>
+          </node>
+        </node>
+      </node>
+    </node>
+
+    <!-- Icons (16x16 & 26x26 PNG) -->
+    <node oor:name="Images">
+      <node oor:name="io.github.ta4anx.libretnx.img.studio" oor:op="replace">
+        <prop oor:name="URL" oor:type="xs:string"><value>service:io.github.ta4anx.libretnx.Dispatcher?studio</value></prop>
+        <node oor:name="UserDefinedImages">
+          <prop oor:name="ImageSmallURL" oor:type="xs:string"><value>%origin%/icons/studio_16.png</value></prop>
+          <prop oor:name="ImageBigURL" oor:type="xs:string"><value>%origin%/icons/studio_26.png</value></prop>
+        </node>
+      </node>
+      <node oor:name="io.github.ta4anx.libretnx.img.margin" oor:op="replace">
+        <prop oor:name="URL" oor:type="xs:string"><value>service:io.github.ta4anx.libretnx.Dispatcher?tolerance</value></prop>
+        <node oor:name="UserDefinedImages">
+          <prop oor:name="ImageSmallURL" oor:type="xs:string"><value>%origin%/icons/margin_16.png</value></prop>
+          <prop oor:name="ImageBigURL" oor:type="xs:string"><value>%origin%/icons/margin_26.png</value></prop>
+        </node>
+      </node>
+      <node oor:name="io.github.ta4anx.libretnx.img.borders" oor:op="replace">
+        <prop oor:name="URL" oor:type="xs:string"><value>service:io.github.ta4anx.libretnx.Dispatcher?toggle_borders</value></prop>
+        <node oor:name="UserDefinedImages">
+          <prop oor:name="ImageSmallURL" oor:type="xs:string"><value>%origin%/icons/borders_16.png</value></prop>
+          <prop oor:name="ImageBigURL" oor:type="xs:string"><value>%origin%/icons/borders_26.png</value></prop>
+        </node>
+      </node>
+      <node oor:name="io.github.ta4anx.libretnx.img.clone" oor:op="replace">
+        <prop oor:name="URL" oor:type="xs:string"><value>service:io.github.ta4anx.libretnx.Dispatcher?clone</value></prop>
+        <node oor:name="UserDefinedImages">
+          <prop oor:name="ImageSmallURL" oor:type="xs:string"><value>%origin%/icons/clone_16.png</value></prop>
+          <prop oor:name="ImageBigURL" oor:type="xs:string"><value>%origin%/icons/clone_26.png</value></prop>
+        </node>
+      </node>
+      <node oor:name="io.github.ta4anx.libretnx.img.barcode" oor:op="replace">
+        <prop oor:name="URL" oor:type="xs:string"><value>service:io.github.ta4anx.libretnx.Dispatcher?barcode</value></prop>
+        <node oor:name="UserDefinedImages">
+          <prop oor:name="ImageSmallURL" oor:type="xs:string"><value>%origin%/icons/barcode_16.png</value></prop>
+          <prop oor:name="ImageBigURL" oor:type="xs:string"><value>%origin%/icons/barcode_26.png</value></prop>
+        </node>
+      </node>
+      <node oor:name="io.github.ta4anx.libretnx.img.batch" oor:op="replace">
+        <prop oor:name="URL" oor:type="xs:string"><value>service:io.github.ta4anx.libretnx.Dispatcher?batch</value></prop>
+        <node oor:name="UserDefinedImages">
+          <prop oor:name="ImageSmallURL" oor:type="xs:string"><value>%origin%/icons/batch_16.png</value></prop>
+          <prop oor:name="ImageBigURL" oor:type="xs:string"><value>%origin%/icons/batch_26.png</value></prop>
+        </node>
+      </node>
+    </node>
+
+  </node>
+</oor:component-data>
